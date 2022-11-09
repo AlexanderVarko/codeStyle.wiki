@@ -1,1 +1,0 @@
-https://github.com/AlexanderVarko/codeStyle/wiki/Rus
