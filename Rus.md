@@ -51,7 +51,7 @@ private int _myDetailedSerializedVar;
 private int _myDetailedSerializedVar;
 ```
 
-1. Имена полей и переменных пишем полностью, без сокращений. Буквы бесплатные, а другим разработчикам понятнее будет.
+1. Имена полей и переменных пишем полностью, без сокращений. Буквы бесплатные.
 
 ```csharp
 private int _bombCounterWithExceptions;
@@ -98,7 +98,7 @@ public class MyBombFactoryProvider<TBomb>
 }
 ```
 
-1. У всех классов должен быть неймспейс. Хотя бы `Toc`. Это необходимо, чтобы в случае чего тонко настраивать линкинг в IL2CPP.
+1. У всех классов должен быть неймспейс. Это необходимо, чтобы в случае чего тонко настраивать линкинг в IL2CPP.
 
 ```csharp
 namespace Toc.Location
